@@ -1,0 +1,14 @@
+docker run -d --name nesne_hafizasi \
+    -p 6333:6333 \
+    -v $(pwd)/qdrant_storage:/qdrant/storage \
+    qdrant/qdrant
+
+
+otomatik başlama yok:
+
+docker run -d \
+    --name nesne_hafizasi \
+    --restart=no \
+    -p 6333:6333 \
+    -v $(pwd)/qdrant_storage:/qdrant/storage \
+    qdrant/qdrant
